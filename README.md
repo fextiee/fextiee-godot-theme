@@ -1,5 +1,4 @@
 # 1.
-## fextiee's Godot Theme :)
 
 ### Base Color - `#10141C`
 ### Accent Color - `#FF8F40`
@@ -9,5 +8,3 @@
 ### Code Font - `JetBrainsMonoNL - Regular`
 
 ### ![Settings](image.png)
-
-## Ayu Theme :)
