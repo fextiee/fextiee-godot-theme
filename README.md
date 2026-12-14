@@ -1,4 +1,4 @@
-# 1.
+# 1. Ayu Theme
 
 ### Base Color - `#10141C`
 ### Accent Color - `#FF8F40`
@@ -9,7 +9,7 @@
 
 ### ![Settings1](image.png)
 
-# 2.
+# 2. Queble's Theme
 
 ### Base Color - `#13181C`
 ### Accent Color - `#86F100`
